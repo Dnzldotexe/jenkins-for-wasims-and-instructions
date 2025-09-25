@@ -44,7 +44,7 @@ zrok version
 
 # Create a jenkins public URL with zrok
 - create an account with [zrok](https://myzrok.io/)
-- copy the account token
+- copy the account token    
 In a **powershell** terminal, execute
 ```sh
 zrok enable <token>
@@ -55,19 +55,19 @@ now access jenkins with the public URL from zrok
 
 # Initial login, plugins installation, and admin creation
 - open local URL [localhost:8080](http://localhost:8080)
-- copy the password in the terminal and login
+- copy the password in the bash terminal and login
 - install the suggested plugins
 - create an admin account
 - open the **zrok public URL** and login using the newly created admin account
 
 
 # Add a GitHub webhook and create Personal Access Token
-- on a FORKED [IMS repository](https://github.com/ztest95/ims/), go to `settings > webhooks` and paste the public URL and add `/github-webhook/`
-- on the FORKED IMS Repository, upload the `Jenkinsfile` from this repository
-- follow this [tutorial](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/How-to-create-a-GitHub-Personal-Access-Token-example) to create a GitHub personal access token classic
+- on your FORKED [IMS repository](https://github.com/ztest95/ims/), go to `settings > webhooks` and paste the public URL and add `/github-webhook/` it should look like: `https://123456.share.zrok.io/github-webhook/`
+- on your FORKED IMS Repository, upload the `Jenkinsfile` from this repository
+- follow this [tutorial](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/How-to-create-a-GitHub-Personal-Access-Token-example) to create a GitHub personal access token classic and copy
 
 
 # Create a pipeline in Jenkins
 - Follow this [tutorial](https://youtu.be/WWzJEnsLz0g?si=zhZyhEAvEFL4sjOQ) to create a pipeline, 
 - on creating credentials, use `Username with password` and paste your personal access token in the `password` field
-- edit anything on `README.md` and push to trigger the webhook
+- edit the `README.md` on your FORKED IMS Repository and commit push to trigger the webhook
